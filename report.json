@@ -1,8 +1,8 @@
 {
-  "generated_channels": 75,
+  "generated_channels": 73,
   "counts": {
     "央视": 41,
-    "卫视": 32,
+    "卫视": 30,
     "体育": 2
   },
   "source_stats": {
@@ -19,7 +19,7 @@
       "error": ""
     },
     "Akira精选频道": {
-      "parsed": 23,
+      "parsed": 20,
       "error": ""
     }
   },
